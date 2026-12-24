@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="300"
+    android:viewportHeight="300">
+    <!-- Dark Background Radial Glow -->
+    <path
+        android:pathData="M0,0h300v300h-300z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="150"
+                android:centerY="150"
+                android:gradientRadius="180"
+                android:type="radial">
+                <item android:color="#C67C4E" android:offset="0"/>
+                <item android:color="#131313" android:offset="1"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Saucer -->
+    <path
+        android:pathData="M150,160m-110,0a110,110 0,1 1,220 0a110,110 0,1 1,-220 0"
+        android:fillColor="#22FFFFFF"/>
+    <!-- Ceramic Cup Body -->
+    <path
+        android:pathData="M150,160m-85,0a85,85 0,1 1,170 0a85,85 0,1 1,-170 0"
+        android:fillColor="#FFFFFF"/>
+    <!-- Rich Espresso Brew -->
+    <path
+        android:pathData="M150,160m-72,0a72,72 0,1 1,144 0a72,72 0,1 1,-144 0"
+        android:fillColor="#2C1609"/>
+    <!-- Latte Art Heart -->
+    <path
+        android:pathData="M150,120 C110,80 80,130 150,190 C220,130 190,80 150,120 Z"
+        android:fillColor="#FFF5EB"/>
+    <!-- Steam Curves -->
+    <path
+        android:pathData="M120,50 Q130,30 120,10 M150,45 Q160,25 150,5 M180,50 Q190,30 180,10"
+        android:strokeColor="#88FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"/>
+</vector>

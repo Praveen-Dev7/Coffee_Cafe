@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path
+        android:pathData="M0,0h200v200h-200z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="200"
+                android:endY="200"
+                android:type="linear">
+                <item android:color="#E9DCC8" android:offset="0"/>
+                <item android:color="#5D4037" android:offset="1"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M100,100m-70,0a70,70 0,1 1,140 0a70,70 0,1 1,-140 0"
+        android:fillColor="#33FFFFFF"/>
+    <path
+        android:pathData="M100,100m-55,0a55,55 0,1 1,110 0a55,55 0,1 1,-110 0"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M100,100m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0"
+        android:fillColor="#4E342E"/>
+    <!-- Latte Leaf Art -->
+    <path
+        android:pathData="M100,70 Q70,95 100,130 Q130,95 100,70 Z"
+        android:fillColor="#FFF8E1"/>
+    <path
+        android:pathData="M100,75 L100,125"
+        android:strokeColor="#4E342E"
+        android:strokeWidth="2"/>
+</vector>

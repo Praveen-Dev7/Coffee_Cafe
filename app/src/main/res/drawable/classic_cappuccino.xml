@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path
+        android:pathData="M0,0h200v200h-200z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="200"
+                android:endY="200"
+                android:type="linear">
+                <item android:color="#E8D5C0" android:offset="0"/>
+                <item android:color="#4E342E" android:offset="1"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Saucer -->
+    <path
+        android:pathData="M100,100m-70,0a70,70 0,1 1,140 0a70,70 0,1 1,-140 0"
+        android:fillColor="#33FFFFFF"/>
+    <!-- Cup Rim -->
+    <path
+        android:pathData="M100,100m-55,0a55,55 0,1 1,110 0a55,55 0,1 1,-110 0"
+        android:fillColor="#FFFFFF"/>
+    <!-- Espresso -->
+    <path
+        android:pathData="M100,100m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0"
+        android:fillColor="#3E2723"/>
+    <!-- Thick Foam Layer -->
+    <path
+        android:pathData="M100,100m-38,0a38,38 0,1 1,76 0a38,38 0,1 1,-76 0"
+        android:fillColor="#FAFAFA"/>
+    <!-- Cocoa Powder Dusting -->
+    <path
+        android:pathData="M100,100m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0"
+        android:fillColor="#D7CCC8"/>
+</vector>

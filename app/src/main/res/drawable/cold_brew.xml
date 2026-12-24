@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path
+        android:pathData="M0,0h200v200h-200z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="200"
+                android:endY="200"
+                android:type="linear">
+                <item android:color="#D8E7E4" android:offset="0"/>
+                <item android:color="#1B4958" android:offset="1"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Glass Shape -->
+    <path
+        android:pathData="M65,40 L135,40 L125,160 L75,160 Z"
+        android:fillColor="#33FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"/>
+    <!-- Chilled Dark Coffee -->
+    <path
+        android:pathData="M68,55 L132,55 L124,155 L76,155 Z"
+        android:fillColor="#1F0D04"/>
+    <!-- Ice Cubes -->
+    <path
+        android:pathData="M80,70h25v25h-25z M100,100h22v22h-22z M82,120h20v20h-20z"
+        android:fillColor="#66E0F7FA"/>
+</vector>

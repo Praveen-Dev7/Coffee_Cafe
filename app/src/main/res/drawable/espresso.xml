@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path
+        android:pathData="M0,0h200v200h-200z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="200"
+                android:endY="200"
+                android:type="linear">
+                <item android:color="#DCC9B4" android:offset="0"/>
+                <item android:color="#21100B" android:offset="1"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Saucer -->
+    <path
+        android:pathData="M100,100m-65,0a65,65 0,1 1,130 0a65,65 0,1 1,-130 0"
+        android:fillColor="#33FFFFFF"/>
+    <!-- Small Espresso Cup -->
+    <path
+        android:pathData="M100,100m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0"
+        android:fillColor="#FFFFFF"/>
+    <!-- Concentrated Dark Brew -->
+    <path
+        android:pathData="M100,100m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0"
+        android:fillColor="#1F0D04"/>
+    <!-- Crema Ring -->
+    <path
+        android:pathData="M100,100m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0"
+        android:fillColor="#8D6E63"/>
+</vector>

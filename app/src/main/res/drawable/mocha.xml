@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path
+        android:pathData="M0,0h200v200h-200z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="200"
+                android:endY="200"
+                android:type="linear">
+                <item android:color="#E9C9B6" android:offset="0"/>
+                <item android:color="#3E2723" android:offset="1"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M100,100m-70,0a70,70 0,1 1,140 0a70,70 0,1 1,-140 0"
+        android:fillColor="#33FFFFFF"/>
+    <path
+        android:pathData="M100,100m-55,0a55,55 0,1 1,110 0a55,55 0,1 1,-110 0"
+        android:fillColor="#FFFFFF"/>
+    <path
+        android:pathData="M100,100m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0"
+        android:fillColor="#2D1500"/>
+    <path
+        android:pathData="M100,100m-36,0a36,36 0,1 1,72 0a36,36 0,1 1,-72 0"
+        android:fillColor="#EFEBE9"/>
+    <!-- Chocolate Drizzle -->
+    <path
+        android:pathData="M80,80 Q100,120 120,80 M80,100 Q100,140 120,100"
+        android:strokeColor="#3E2723"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"/>
+</vector>

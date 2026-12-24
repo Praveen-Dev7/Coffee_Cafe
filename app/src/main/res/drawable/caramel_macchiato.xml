@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path
+        android:pathData="M0,0h200v200h-200z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="200"
+                android:endY="200"
+                android:type="linear">
+                <item android:color="#FFE1C4" android:offset="0"/>
+                <item android:color="#5D4037" android:offset="1"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Saucer -->
+    <path
+        android:pathData="M100,100m-70,0a70,70 0,1 1,140 0a70,70 0,1 1,-140 0"
+        android:fillColor="#33FFFFFF"/>
+    <!-- Cup Rim -->
+    <path
+        android:pathData="M100,100m-55,0a55,55 0,1 1,110 0a55,55 0,1 1,-110 0"
+        android:fillColor="#FFFFFF"/>
+    <!-- Coffee Brew -->
+    <path
+        android:pathData="M100,100m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0"
+        android:fillColor="#3E2723"/>
+    <!-- Milk Foam Layer -->
+    <path
+        android:pathData="M100,100m-36,0a36,36 0,1 1,72 0a36,36 0,1 1,-72 0"
+        android:fillColor="#FFF8E1"/>
+    <!-- Caramel Drizzle Pattern -->
+    <path
+        android:pathData="M75,90 Q90,70 100,90 T125,90 M70,105 Q90,85 100,105 T130,105 M80,120 Q90,100 100,120 T120,120"
+        android:strokeColor="#C67C4E"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"/>
+</vector>
